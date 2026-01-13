@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dual Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- SIMPLE CALCULATOR -->
+  <div id="simpleCalc" class="panel active">
+
+    <div class="display-box">
+      <div id="simpleExpression"></div>
+      <div id="simpleResult"></div>
+    </div>
+
+    <div class="keys">
+      <button onclick="simpleInput('7')">7</button>
+      <button onclick="simpleInput('8')">8</button>
+      <button onclick="simpleInput('9')">9</button>
+      <button onclick="simpleInput('/')">÷</button>
+
+      <button onclick="simpleInput('4')">4</button>
+      <button onclick="simpleInput('5')">5</button>
+      <button onclick="simpleInput('6')">6</button>
+      <button onclick="simpleInput('*')">×</button>
+
+      <button onclick="simpleInput('1')">1</button>
+      <button onclick="simpleInput('2')">2</button>
+      <button onclick="simpleInput('3')">3</button>
+      <button onclick="simpleInput('-')">−</button>
+
+      <button onclick="simpleInput('0')">0</button>
+      <button onclick="simpleInput('.')">.</button>
+      <button onclick="simpleCalculate()">=</button>
+      <button onclick="simpleInput('+')">+</button>
+
+      <button class="wide" onclick="simpleClear()">AC</button>
+    </div>
+  </div>
+
+
+  <!-- SCIENTIFIC CALCULATOR A -->
+  <div id="scientificCalcA" class="panel inactive">
+
+    <div class="display-box">
+      <div id="scienceExpression"></div>
+      <div id="scienceResult"></div>
+    </div>
+
+    <div class="keys sci">
+      <button onclick="sciInput('sin(')">sin</button>
+      <button onclick="sciInput('cos(')">cos</button>
+      <button onclick="sciInput('tan(')">tan</button>
+      <button onclick="sciInput('log(')">log</button>
+
+      <button onclick="sciInput('(')">(</button>
+      <button onclick="sciInput(')')">)</button>
+      <button onclick="sciInput('π')">π</button>
+      <button onclick="sciInput('e')">e</button>
+
+      <button onclick="sciInput('√(')">√</button>
+      <button onclick="sciInput('x²')">x²</button>
+      <button onclick="sciInput('^')">^</button>
+      <button onclick="sciInput('/')">÷</button>
+
+      <button onclick="sciInput('7')">7</button>
+      <button onclick="sciInput('8')">8</button>
+      <button onclick="sciInput('9')">9</button>
+      <button onclick="sciInput('*')">×</button>
+
+      <button onclick="sciInput('4')">4</button>
+      <button onclick="sciInput('5')">5</button>
+      <button onclick="sciInput('6')">6</button>
+      <button onclick="sciInput('-')">−</button>
+
+      <button onclick="sciInput('1')">1</button>
+      <button onclick="sciInput('2')">2</button>
+      <button onclick="sciInput('3')">3</button>
+      <button onclick="sciInput('+')">+</button>
+
+      <button onclick="sciInput('0')">0</button>
+      <button onclick="sciInput('.')">.</button>
+      <button onclick="sciCalculate()">=</button>
+      <button onclick="sciClear()">AC</button>
+    </div>
+  </div>
+
+
+  <!-- SCIENTIFIC CALCULATOR B (commented full) -->
+  <!--
+  <div id="scientificCalcB" class="panel inactive">
+    FULL ADVANCED SCIENTIFIC WITH:
+    sin⁻¹, cos⁻¹, tan⁻¹, n!, 10^x, exp, DEG/RAD, memory
+    (FULL UI commented intentionally as requested)
+  </div>
+  -->
+</div>
+<div id="switchBtn" class="switch" onclick="toggleMode()">➜</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
